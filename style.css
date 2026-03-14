@@ -1,0 +1,105 @@
+img {
+    position: absolute;
+    top: 35%;
+    right: 50%;
+    left: 70%;
+    bottom: 35%
+}
+
+
+.button {
+    background-color: blue;
+    color: rgb(193, 194, 195);
+    width: 120px;
+padding: 15px 25px;
+border-radius: 12px;
+}
+
+.notification {
+    position: absolute 0;
+    top: 8px ;
+    right: 8px ;
+    border-radius: 50%;
+    padding: 5px 8 px ;
+    font-size: 12px ;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+}
+
+
+.red {
+    background-color: rgb(224, 11, 11);
+    left: 50px;
+    top: 50px;
+    z-index: 1;    
+}
+ .blue {
+background-color: rgb(9, 30, 224);
+left: 110px;
+top: 110px;
+z-index: 2;
+ }
+
+ .green {
+background-color: rgb(25, 232, 18);
+left: 110px;
+top: 110px;
+z-index: 3;
+}
+
+.notification {
+position: absolute ;
+top: 50% ;
+ right: 12px ;
+ border-radius: 50%;
+ padding:10  6px 9px ;
+font-size: 15px ;
+}
+
+.button1 {
+    position: absolute ;
+ background-color: blue;
+ color: aliceblue;
+ width: 120px;
+ padding: 15px 25px;
+ border-radius: 12px;
+}
+
+.button2 {
+    position: absolute ;
+    background-color: blue;
+    color: black;
+    width: 125px;
+    padding: 10px 15px;
+    border-radius: 15px;
+}
+
+.button3 {
+    position: absolute ;
+    background-color: blue;
+    color: aliceblue;
+    width: 130;
+    padding: 20px 25px;
+    border-radius:20;
+}
+
+
+.notification1 {
+    position: absolute ;
+    top: 0px;
+    right: 0;
+
+.notification2 {
+    position: absolute ;
+    top: 50% ;
+    right: 50%;
+}
+
+.notification3 {
+    position: absolute;
+    top: ;
+}
